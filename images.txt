@@ -1,4 +1,4 @@
 #ghcr.io/nextcloud-releases/all-in-one:latest
---platform=linux/arm64 mingrammer/flog
+--platform=linux/arm64 grafana/grafana:12.4
 #nextcloud:latest
 
