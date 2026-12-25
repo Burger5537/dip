@@ -1,4 +1,4 @@
 #ghcr.io/nextcloud-releases/all-in-one:latest
---platform=linux/arm64 mingrammer/flog:latest
+--platform=linux/arm64 t8y2/motty-web:latest
 #nextcloud:latest
 
